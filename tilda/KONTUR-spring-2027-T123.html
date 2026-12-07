@@ -1,0 +1,136 @@
+<style>
+  #kontur-spring-2027 {
+    padding: clamp(48px, 6vw, 88px) 30px clamp(28px, 4vw, 56px);
+    background: #fff;
+    color: #17211e;
+    font-family: TildaSans, Arial, sans-serif;
+  }
+
+  #kontur-spring-2027 .ks-card {
+    position: relative;
+    box-sizing: border-box;
+    max-width: 1200px;
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 24px 48px;
+    padding: clamp(22px, 3.2vw, 48px);
+    border: 1px solid #096041;
+    border-radius: 30px;
+    background: #FAFAF9;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    #kontur-spring-2027 .ks-card::after {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      border-radius: inherit;
+      box-shadow: 0 0 0 2px rgba(9, 96, 65, .22), 0 0 12px rgba(9, 96, 65, .16);
+      opacity: 0;
+      pointer-events: none;
+      animation: kontur-spring-border 1.6s ease-in-out 300ms;
+    }
+  }
+
+  @keyframes kontur-spring-border {
+    0%, 100% { opacity: 0; }
+    45% { opacity: 1; }
+  }
+
+  #kontur-spring-2027 .ks-title {
+    margin: 0 0 10px;
+    color: inherit;
+    font-size: clamp(26px, 3vw, 44px);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -.02em;
+    text-wrap: balance;
+  }
+
+  #kontur-spring-2027 .ks-copy {
+    max-width: 49ch;
+    margin: 0;
+    color: #69736f;
+    font-size: clamp(16px, 1.4vw, 19px);
+    line-height: 1.45;
+  }
+
+  #kontur-spring-2027 .ks-offer {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+
+  #kontur-spring-2027 .ks-label {
+    margin: 0 0 4px;
+    color: #69736f;
+    font-size: 15px;
+  }
+
+  #kontur-spring-2027 .ks-value {
+    margin: 0;
+    font-size: clamp(36px, 4vw, 62px);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -.035em;
+    white-space: nowrap;
+  }
+
+  #kontur-spring-2027 a.ks-button {
+    box-sizing: border-box;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 52px;
+    padding: 12px 26px;
+    border: 1.7px solid #096041;
+    border-radius: 30px;
+    background: #096041;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+  }
+
+  #kontur-spring-2027 a.ks-button:hover { background: #064c34; }
+  #kontur-spring-2027 a.ks-button:focus-visible { outline: 2px solid #096041; outline-offset: 4px; }
+
+  @media (max-width: 1050px) {
+    #kontur-spring-2027 .ks-offer { align-items: flex-start; flex-direction: column; gap: 14px; }
+  }
+
+  @media (max-width: 980px) {
+    #kontur-spring-2027 { padding-inline: 24px; }
+  }
+
+  @media (max-width: 740px) {
+    #kontur-spring-2027 .ks-card { grid-template-columns: minmax(0, 1fr); }
+    #kontur-spring-2027 a.ks-button { width: 100%; }
+  }
+  @media (max-width: 680px) {
+    #kontur-spring-2027 { padding-inline: 18px; }
+  }
+
+  .t-rec:has(#kontur-spring-2027) + #rec2498665781 .knt-why::before {
+    content: none;
+  }
+</style>
+
+<section id="kontur-spring-2027" aria-labelledby="kontur-spring-title">
+  <div class="ks-card">
+    <div>
+      <h2 class="ks-title" id="kontur-spring-title">Планируете строить дом весной?</h2>
+      <p class="ks-copy">Подпишите договор до <time datetime="2027-01-31">31 января 2027 года</time> включительно, чтобы получить скидку на строительство.</p>
+    </div>
+    <div class="ks-offer">
+      <div>
+        <p class="ks-label">Скидка</p>
+        <p class="ks-value">500&#8239;000&nbsp;₽</p>
+      </div>
+      <a class="ks-button" href="#popup:skidka">Зафиксировать скидку</a>
+    </div>
+  </div>
+</section>
